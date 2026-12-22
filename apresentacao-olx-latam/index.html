@@ -481,8 +481,8 @@ h2 i,h1 i,.serif i{color:var(--ac)}
 
 <!-- 17 IMPLEMENTAÇÃO -->
 <style>
-.tl{position:relative;margin-top:56px}
-.layers{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:24px;align-items:stretch;margin-top:30px}
+.tl{position:relative;margin-top:50px}
+.layers{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:24px;align-items:stretch;margin-top:40px}
 .layers .lt{font:500 15px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);align-self:center;width:150px}
 .layers>div{background:var(--bg2);border-radius:18px;padding:18px 22px}
 .layers b{display:block;font:400 30px/1.1 var(--serif)}
@@ -503,6 +503,11 @@ h2 i,h1 i,.serif i{color:var(--ac)}
 <section class="slide" id="s17" data-sec="Implementação">
 <div class="lbl r">Implementação</div>
 <h2 class="t r" style="--i:1">Rollout em <i>quatro fases</i></h2>
+<div class="layers r" style="--i:2"><span class="lt">Camadas de mudança</span>
+<div><b>Superfície</b><em>cor, tipografia, bordas, motion</em><i class="imp">baixo impacto em conversão</i></div>
+<div><b>Componente</b><em>estrutura e hierarquia</em><i class="imp">impacto moderado</i></div>
+<div><b>Conteúdo</b><em>textos, CTAs, ordem</em><i class="imp">impacto alto</i></div>
+</div>
 <div class="tl"><div class="rail"><i></i></div>
 <div class="phases">
 <div class="r" style="--i:2"><h3>Fase 1</h3><ul><li>Ajustes sistêmicos no DS (temas e tokens)</li><li>Imagens de branding</li><li>Alinhamentos com times e áreas</li></ul></div>
@@ -510,11 +515,6 @@ h2 i,h1 i,.serif i{color:var(--ac)}
 <div class="r" style="--i:4"><h3>Fase 3</h3><ul><li>Ajustes locais nas squads (estrutural)</li><li>Atualizações do DS</li></ul></div>
 <div class="r" style="--i:5"><h3>Fase 4</h3><ul><li>Desktop e m-site</li></ul></div>
 </div></div>
-<div class="layers r" style="--i:7"><span class="lt">Camadas de mudança</span>
-<div><b>Superfície</b><em>cor, tipografia, bordas, motion</em><i class="imp">baixo impacto em conversão</i></div>
-<div><b>Componente</b><em>estrutura e hierarquia</em><i class="imp">impacto moderado</i></div>
-<div><b>Conteúdo</b><em>textos, CTAs, ordem</em><i class="imp">impacto alto</i></div>
-</div>
 </section>
 
 <!-- 18-21 ANTES E DEPOIS -->
@@ -653,23 +653,34 @@ h2 i,h1 i,.serif i{color:var(--ac)}
 
 <!-- CONEXÃO LATAM -->
 <style>
-.con{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:64px}
-.con>div{background:var(--bg2);border-radius:24px;padding:40px 38px}
-.con b{display:block;font:italic 400 64px/1 var(--serif);color:var(--ac);margin-bottom:22px}
-.con h3{font:400 38px/1.1 var(--serif);margin-bottom:18px}
-.con p{font-size:24px;line-height:1.45;color:#444}
-.conq{margin-top:48px;font:400 36px/1.2 var(--serif);max-width:1500px}
+.con{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px}
+.con>div{background:var(--bg2);border-radius:24px;padding:28px 32px}
+.con b{display:block;font:italic 400 48px/1 var(--serif);color:var(--ac);margin-bottom:14px}
+.con h3{font:400 32px/1.1 var(--serif);margin-bottom:12px}
+.con p{font-size:24px;line-height:1.42;color:#444}
+.conq{margin-top:26px;font:400 30px/1.2 var(--serif);max-width:1600px}
+.ai{margin-top:32px;background:var(--ink);color:#fff;border-radius:24px;padding:32px 36px;display:grid;grid-template-columns:300px 1fr 1fr 1fr;gap:28px;align-items:start}
+.ai .h b{display:block;font:italic 400 48px/1 var(--serif);color:var(--ac);margin-bottom:10px}
+.ai .h h3{font:400 30px/1.1 var(--serif)}
+.ai .h small{display:block;font-size:17px;line-height:1.35;color:rgba(255,255,255,.6);margin-top:10px}
+.ai div p{font-size:22px;line-height:1.4;color:rgba(255,255,255,.82)}
+.ai div p strong{display:block;color:#fff;font:400 24px/1.15 var(--serif);margin-bottom:6px}
 .conq i{color:var(--ac)}
 </style>
 <section class="slide" id="sCon" data-sec="Conexão com milhas">
 <div class="lbl r">Conexão com LATAM Pass</div>
 <h2 class="t r" style="--i:1">O que esse case traz para <i>milhas</i></h2>
 <div class="con">
-<div class="r" style="--i:3"><b>01</b><h3>Confiança e clareza em um sistema complexo</h3><p>Na OLX, reduzimos ruído e insegurança. Em milhas, a mesma lente ajuda a deixar claro quanto vale a milha, a validade e o caminho até o resgate.</p></div>
-<div class="r" style="--i:4"><b>02</b><h3>Especializar sem fragmentar</h3><p>Verticais com identidade própria sobre um design system multimarcas. Em milhas: voos, parceiros, Shopping e Clube numa experiência coerente, inclusive entre os apps LATAM Airlines e LATAM Pass.</p></div>
-<div class="r" style="--i:5"><b>03</b><h3>Evoluir sem quebrar métricas vitais</h3><p>Rollout em fases, por squad, com guardrails de conversão e engajamento. Em milhas: lançar novidades protegendo acúmulo, resgate e receita.</p></div>
+<div class="r" style="--i:3"><b>01</b><h3>Confiança e clareza em um sistema complexo</h3><p>Deixar claro, em voos parceiros, quanto a pessoa vai acumular, quando as milhas entram e o que fazer se algo faltar.</p></div>
+<div class="r" style="--i:4"><b>02</b><h3>Especializar sem fragmentar</h3><p>Companhias parceiras com regras e marcas próprias, numa experiência coerente sobre um design system multimarcas.</p></div>
+<div class="r" style="--i:5"><b>03</b><h3>Evoluir sem quebrar métricas vitais</h3><p>Evoluir a experiência em fases, integrada a parceiros externos, com guardrails que protegem acúmulo, resgate e confiança.</p></div>
 </div>
-<p class="conq r" style="--i:7">Uma pergunta para vocês: onde a experiência de milhas hoje mais <i>perde confiança</i> ou clareza?</p>
+<div class="ai r" style="--i:6">
+<div class="h"><b>04</b><h3>IA, automação e agentes</h3></div>
+<div><p><strong>Agente de recuperação de milhas</strong>Identifica milhas de um voo parceiro que não entraram e guia a solicitação, sem formulário longo.</p></div>
+<div><p><strong>Acompanhamento das milhas</strong>Avisos de quando as milhas do voo parceiro entram e do que falta para recebê-las.</p></div>
+<div><p><strong>Escala no design</strong>IA gerando assets e variantes por parceiro dentro do design system, com consistência e em escala.</p></div>
+</div>
 </section>
 
 <!-- 23 ENCERRAMENTO -->
@@ -681,7 +692,9 @@ h2 i,h1 i,.serif i{color:var(--ac)}
 #s23 a.cta{display:inline-flex;align-items:center;gap:20px;margin-top:90px;font:400 34px var(--sans);color:var(--ink);text-decoration:none;border-bottom:2px solid var(--ac);padding-bottom:10px;transition:gap .35s var(--out),color .25s}
 #s23 a.cta:hover{gap:34px;color:var(--ac)}
 #s23 .sub{font-size:28px;color:#666;margin-top:40px}
-#s23 .contacts{display:flex;gap:44px;margin-top:56px}
+#s23 .askq{font:400 30px/1.25 var(--serif);margin-top:24px;max-width:1080px}
+#s23 .askq i{color:var(--ac)}
+#s23 .contacts{display:flex;gap:44px;margin-top:44px}
 #s23 .contacts a{font-size:28px;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--ac);padding-bottom:8px;transition:color .25s}
 #s23 .contacts a:hover{color:var(--ac)}
 </style>
@@ -689,7 +702,7 @@ h2 i,h1 i,.serif i{color:var(--ac)}
 <div class="lbl r">Obrigado</div>
 <h2 class="t"><span class="ln" style="--i:1"><span>Obrigado.</span></span><span class="ln" style="--i:2"><span><i>Perguntas?</i></span></span></h2>
 <p class="sub r" style="--i:4">João Bosco · Specialist / Lead Product Designer</p>
-<div class="contacts r" style="--i:5"><a href="mailto:jboscodesign@gmail.com">jboscodesign@gmail.com</a><a href="https://www.linkedin.com/in/jboscodesign" target="_blank" rel="noopener">linkedin.com/in/jboscodesign</a><a href="https://jboscodesign.com.br/" target="_blank" rel="noopener">jboscodesign.com.br</a></div>
+<div class="contacts r" style="--i:6"><a href="mailto:jboscodesign@gmail.com">jboscodesign@gmail.com</a><a href="https://www.linkedin.com/in/jboscodesign" target="_blank" rel="noopener">linkedin.com/in/jboscodesign</a><a href="https://jboscodesign.com.br/" target="_blank" rel="noopener">jboscodesign.com.br</a></div>
 <img class="av f" style="--i:3" src="data:image/webp;base64,UklGRkAXAABXRUJQVlA4IDQXAABQdQCdASr/AAEBPjEYikOiIaEjJFQKYGAGCWdEFQXZmMErjfej1f/A/tPpt8n+A/97bPo3zef8L1ueLT50fsL81/m7enLzZuqJ9E/pn8Dw6n3iP+P/Zf6nc3cib5V+HP3P+E5HeAv7Q/zn5Z/l7zqwCfrz/vuO77Vf9D3Avy45VKQ7/s+zR/l//LzZ/V/sFfzr+3f9DgpCU37hqkl/66eXpBVER0Ecqs6H8tRnYekc69jy9x9MGkSPYdFPDzNAO0bvrrVdMyj8HFuPRjrjQwOKrmah5DvEex0w6yoi0DoM8w2cr9ucJ2MAhlfiTGcqjnFwm5N+EPpnNyNt1DwQycU9Pl4U2DEGsCxef38lUsRSaHbi8ox24ebjfaOufu44y6QYWOb7sZIXz3Kifbp50yUOgsZelPag8J9wssrG8ZCI/6xkhqN3CS///5luEdn4Uv+oYAjWgfqCi0aTqRCRM9w1/0Ff33D361rHm0hn8R9i9gNFBs4uA0AMQ0dbCc9vnOqmr1DALR7iz8+hJuZDPU3fopdnQbgZxZO0C0O8cqnO7VyitA67IdxzQFXUQNRyXmbJJL/IMZXUKLcJxPmfxMdSZyjM/dGGj9bjmfiiqYK6FpW/aH+YDxArEvxb/vpYlqbuycyHh6uN+j/O19D0+ID56NrtXE/3xN6okCzvgV7KCo8G/FwkrcwunJ9HUwtMzLfpmR5F7dikcvi1T7NoY7BMB3P4L+tjiQ6l1g6IMZ1JeY9m4Q6PRaf969q/hM2dPMztF1rhIb+5qoZSEaczzq8ueRJaIhTbxzGt//peNPzOERY/Mmv+7kQKe1ykyf0wOBBHHCvychW9kCeMvlK37K7HkMtkP6X+iNMrfBxVA0MdtaCJ+s/jkLXs6WrKmOaT0YfEWJfOlekHbjhRn/9oIUB98XFjK2/IWQ4wBservMggg1J+VJVnj+7xOW25e8fRNM5PDxXlopNUCc2zZ3U+As75r/7eonDqWScCdefUmkSekf3nM4FIrIjj4x8wozBDos9tHGDL+Rc9TAKN+dhOinJY+8BGDARWT1hcAogM54bsDIzAwfYZf8zqj6Fm7XiEOP3vguKOxp5OSwwsYsnqtiMTPFBBrGO414uFhRk08FXE7G7TbtHsQJyBt9aUTIaCTqTRnAh2WoNXqBET+jAXeN+ngB31Brf5DKEydQe29tF/0HJEj31c8pEgFMU7VPpP1lzYNe0Bx2lrrCEmLQLI/pp2ILYm0lJSUlJSUlJSUlJSUlEroAD+8lxYkF8rg9SnYoIDM29g1iEDw4Q04EaSvVCphde+0SVhROH5pE5WjDkBDraxKF4MCU+LrHwuHDNEN/1sBUEzpz8yBE25MvA1DZcs+Ma0p6ZW+cVxkPIB1a0b7hQpNjjD2sZosAMR4N2Qp3vJ59qNWLdp/yvrnh0us3pKvOeFkjFpQGfvByz07Lb9HL89P1uIHTk21EgcsxgfeGzpfA3gc8L1Pxty5yyZb23iCTj/QecllvuUe0pmtdUcHZj39OXD3zylLMZt2XfZdXtFrUhgC38Cuqa9gnh3fa3XoPR+l21Owy3xHn4i863Q+6RioEaxPUlqJr/VxtofNB1xyIEbMNyZgN5p7jCUoQ65e27fiprfuF+ogaWG/nhCj4qjWqN8iuIN/02IrN3swKnx/AzHzHpcbOUzW8xD347SQSkH19Z1OcT/8Cz0eD1GpdPL8kEGATPF8E0FIn5/9cy5ge8w/C0jQBHB3Ovlnwuw3Oi3+g5z6sdcyM8jc05LRFFQpvTOQT0bu3RP5yrmZ78o++PGE7r/tV+HFY8o7BX9aA7EWODNYeqZns2D2RumFMw7JEYjp79Hgw3MNu0uXT6vXV/P+I7NPxPe6i6aTZXe4un0Oc97Hy3bP58ziNukCxz3pWB30bIK+/NZh3byva675UjwOJNj/K4YSPYVMhbIfpcRZJHseWVlvyhAa8ZPZ90vTReFKGGsCrDkHG2h2f7XtRSnrL81k5rnnJ7KtU2WvhlrUlQbAg4ViCXyGxP+YXy2KSDo6HhRlPTMOMdGAL3dukApFQxjFRdeaha+bclidPCWdGja/QCQ84yKI/PYnB4JZPleRPpOHl2GulxkFUO9KTaX0m+K7jNCNs9nWk54NLsRxKF9vLDLBDGzHRW9LVHPujea2YnzJTNrWlMi6pFgkToICIzncg13c1PmMvyES5K7pMRkcOhsPm0ujGJqoXyU0jG6tDB6bCTHWKpvy8g/UedyjqXyD2T89brhPUrSFv4rwJGCsebJbg+DGjssAamrzF+/sstjD2RCz78/VrssGxY2qHXFK1V9L5dspGVuAYCfSTd73xutE4tAyZvABVj/EXBQrDDoGWXh+nLLTv7SLDkn4ou+yrka/e4xd9b1L1hmM1nHkqzt/sHOlE1g49NevA1evgJpTcnd4HobfnHzDRLkWkI3jBRdzzmc7fNzqwlL8PwGcwCc+hR+XRe9ONpBq1smNP+6v/FVPKEE1l1H11woaMN6M/d/sKyPz9e2rKjgCrdYQUUJOp3QoMh632mG+V/tP1CGmuzhVQxzzDOlOTa8C6dQTPHZMnIbDtzJxQvRmKwv+J1WYe4p2xoYr3Ru2pesNYMu9QcSXjiUtckPAhnhKN88F/wEWJ/PgNP2LwBljmDx9AEOv3uqwER3nQBV1EgG3RhHgVC0zJmx33ysWf9ewKZ0QlPqWVnBnr3VVFOCvjz0ltf7p+AvMdF/L/Z834f2/ZyT9WJqOJ/vnM0T4W0yT/oJENN9P3S40/pBNL1uAeRUxZQT4lP8giGTQwOZ11ZW1+phun2R8g3uCSQ4k3j/b76fNyWeA5xLmesF6UBCWzTjDL/4bNHcY2aY/cajgCG1NQPOGeR1lE4bnT4G8AUnBjoHN8E70OHnN6dbPEW1UDLRh5tnnihJjN06m0YJWRG8IlL5Sr2TrMRy/5D4uH7PPgn8C4dyh1uFAuKQO1wl3Oy/Dfx+P8unGaXk71T/gREUbnUeO6MHexvP/E0X1avXF8C3VtTzx8r/zka67P/MmKKHj/dPjcMFFNBX1fM9sY5HfO4+/0OtY6ddsKIhtJNWHKyWkQjn+r4aBrQQJacN/N9wLDXQUE+UJd/54ET4UK/3ipFUIgZpUJYDEeozqfpgkgJJfF/5ez1uC6wW9/to+PuLo4gXKpCZCfQTep+B3ANvpe0wsYUY9Ja1QLEOAKo7l3DnyK8gyA3+6mRfvD4X4aXUDjvv5KYdi/3Sjkorwwxn9WAt/5+eOfye8hXcFI78ycCuWL0wi7mWZ2kLKCvoHo+xwrnOZF8KT8ZIcS+AEOj7G6JZmvzN9CreF6NQAF5lIlBcvioiOlYxfVFiUkv5CP29i/Twv6G8+xxaD1ZQcoOcaeu4A3aDLEutjSTB2REeJAAJDxRB8oQGfbtsubQ4mAhbmZypf8EfiMrZfd5oIMRWhnEH1pam3pVq9za6KXfi5yUHA7fK4DgKza8cO2wVJoTyq1WRPsV5wvyhv29M/NAPKzlEVyDShnhZbLwfu55tsyfpAdiOIrXQS3lg4PXFmsxny4rWA/c7Kf+XuJPR0ZfCJJ1N4TorulluUkbr2iKO3CZTpB/j/v/0OnUr2milXoXv6/+lzKDwtLr7n9wRoByyvnfxcWfnmB429roCvSUhWpv65eoezJOpmxw/7jTtlPmdq8ka1sr3t+g7gd40GBBHmp/x1LSUpxKvLGExAHsqjOUbzMneefPpqqs0r9jFQn2LMz9aFa/Wxfr2cU3qQf4WHCEycZ0A2l0xLwQDeM7drf6ypa6z5x0TR3mxxaNdhcr/UWgBluXtHCME4+3afoDU7Nu0k/1T4XZWAltGrPiS7u271plHjdJjEYNIeFYPRYEvDq/NbDAPfEtuM8qaWZbO10T1INwQquEL8EpacZSplIIy/uXZI1E49JYB2b17GcPGAODAuitIZTiMsjkktSvP2zSsWJlxugjGih4J1BrvXj/ztwRe0XIkImgw9/iU6OVWU4WIaXgH44iFxQ+6g+qYB7MHsLm8cLMA8WN8M9o/zo1wsWIShjMHuPh28kQSzdqzYNjRKdxBw/5Ojgo7InkywEmTFkZwnD3UK31t6rx+qKIpXuZc3Awwpn+hWBTeafgdRUuLJthPWqoJK3EVSyRjiwV3qwySrmm26YFsf7ft3D59M7Raqo1uBuKFimvd2jD/xbEvhVJjiU+0OQf9b8hkdxzX0jpKyOSFzzmtYkmjxX9MX+4jG7XIsUMg5rPX3ZKVNybh8MRC0VvxWO/GfOV2xp5Loqa3pfJjouRh9oOsoICCCUIV5Aj9wfY6C3wEdu8oo6xrB4GUqHD/7D2VrlY/yXHDNMQD6gZKfvLzT88qKTstW82s3az0W94OEWsk3c/6s8ZWJml80/yqsR1kch+dfM4fs/KIQCXH8bPizp0A5EF1KmQJsAdVaPsCb//Y5SbkM+uZPderWBc1tt13qS+ixSrDPAs4TkapE+1+2Y7gi3uXNSjvtCwp9vRPm0xBRtFNb5Tuof0DzGncboIWqSP6Sy9L+B7V0MT4Vwj2+hkQPJHsxOCmLh/y0ey899IyBxZSsrnkyoato39ZgeUfjoN1Y4aXJhv/XLBlSMOD/TcPMiT2zgz9XovNJOy+5jc9fuJvfz99PolZSbJjav0x5/+Y/jlg0mLqZ9eXHQghLYR+l2i9ChwSeFcPdX393SM1EaOOteoOKmWfkXd3AaF3ttIRTsNSnBkZcBVqGF2wJYecSF+SuTmB/zEJ80XaA3vfWZ/wsPLAvpym9lwC8pCcJY0V2tB96s3fNYEwROr8U70ttVYk8evR4aVDwYw0tt08YGrXIssuNldAO+JpYUDsW/5G54Ft87g1oXnFTD9yJ16IuQxIV0wxY/mmrLD196XiexZT6ygaiBg6xYxA92oITQ0Jq31XGn0epwsAr88VOW6UvyToFzNgOd2rdZ5giouKT8A26hGxM669ZVbwNB+KtEKFL3MBii0hbM9AYhEB/Q1TpqPbNSDlUisfukb/2t+6h7wD2QJbnVacvPzQWaMjnwCYMEPCP0PSzC9ZTjIecGXlYJlp/rhYn0CzMpuk685poo+R2Af8bEo972Ugl++PTo1aAifPkFETEfRy2VaBDdr2ERPU6Qtwl78pF9eL0yqOGHvm+MTFeD/Uuj7SSfe0H5BGdSrLVbhTRQ8JvDXedKnXD+O8D4LuNAynPmQOnDw+of8yaOsiM3BnKyssF0UZG/wugOwKWkpHAkgPbefRrP0QiPAzNdLQQydD5rbfIksq/DGiTmfUjwXNcbPJZq2IyQ03jM6xTcM/k7+Yd06wZy0MYrBRAaSDDWk0Ht8yls8mNiJxLbMyfcXNGefDEgWNjPSbm9HV1OGkxaYE5eogSSqP+pZeW/wSkvhwWCIE2anmBmDA/lg5tUAg7LsmGtpVl4Hs8rhlhoyinKBm8fSjaoj9eRdxxcvVx8y/snOuhHkQIcAEJUZobsteZohzdK3hpYtMrPM+pJB0bTRgcdhQKMXRuK+JIjoDMsjFLuSMEFzbciKVtGJXwCQlBxcHTdQ2jR+pGGU1BEZ8jzi8G+BUGFQ3ecD3XNWAnasH5qZBswEIYRmw6fH3A1Ei/OXNsUlKHZ8ZTbIQRGg+/fWeMQm8lQq95w1xNyhw8XnAWGxnnZRDoefnvRIdKQrz9KlCyuloI3O580KEWRrPITIW1znKCrdj523j6HRIHwIL6IJYPm4RFEvpGbWNr/ZGaCBJTTf3HnfkMfR+KVNmZy3n5F/OJA42VLS37w87Dz+NykAmz6Ix5sq2zTFcxeuRcxTudy81ibVpoLrb/3gl/7v+TT1I8fr6NguzK9U8XunQHld/hRa122gECvtSNHs1OFA2QTrt5Nl773GBcH9Ix4O1KI290Bg/JbPe/W09DeZuTUwab+WL1xIZKsxADqimz3AV3rkdNL/zVsqA9lFh0G0Sby/wK5yOk6HIjmsrma0DdEmDX81p/ktU0GBCS57c42Bj+p9uJjrICMkP/OhIYeFT3Rgmbl6jg1UbzqCaGp/TJ2UXKrjWgtLwVysaWiJhDKAjdHngFfLSB1OVupkg/7M36fvnc6IQgDOJ8su1sZwkCTb6H0Cv4PG215H/Fq81m/1KU1baZJM/pvyquVPXwJlRdPmzQjxxFuz+D2TsjFTzDufwxI68JBc3S+nM8klBGh0VI49ONYtubKp8gnaZcTkqnlCqfTBkPrJG8utkiSfteKClw8k+bzbnGZMI6qUDwZR8zcNPuHZq9sFZCYMGpEmO+7iAFgtde75YH6Jln4Mdcez7C2prp4/Z+dJEwpDRsWULxxt/N9ZNOUeTtvJS3syrWV5XanAqHUb24CqcJAGjURQLIyl02QAYSfuerFgL+LZR8d2JtgvgwSVeDIgyMql0wyC1EaOhUte0BSs+fbFYjMqKbhCwQxHxTRSJapj2ZX6BncxgMGU7/SPxBhL9osjtO/z+/eEKjLTnNF7g+9kVoHm8GRYaFgjKkJqtdElC2+bZ3mwAVXwuAD7lPMk7eQVJ63ud0yzWnLQrZ12vfrXH7FifnNkzzLpXcBSyWMGpuTTIHwxTlF4kOkeQj2/FCrn4UcZW/sA0ogXbmbb1TZPxKTV15sAa5MWyeHqmxVPBjq18rI7qzkUuCQeYY2w0puBeiGd05fBaU6DVBWBIyvpTba1ZaGcP9Jks2cmD2oq4XEfeWLZIPilOCPYmO1V+8biIlr7laAfitgnxHczk571Mr44Pr6KmMRhn370qo8/mjEeaefnNah+XCpe1/VBMMPQO7FpbhPXI8J0GVByxr5MP+iF4QaPcrZCEWnmos1E77e8kmclLqIMFV0g15zBF/8IBaXxdUz9vJVK79yEyAgJBugAw1BDlV6cv3SMuKQbCefJ12w0wOLqnfuiwAVFptZ5CejFMahwUagVZhPtclicniPNLCc+ZJl6FNa8OdwwJmMbADbcPBSq/lSeazxcpRwlb1nyRf7EHhzQr2Xh9VeU8W97MO4RbbI6pASicm5rNcDSJRymSx5H9TxLVxMppvtZD5UWhdha/90ikX/1LP+Ywh9wVdr+Qk2pcjoci4QnjG9mMppZfjV3ZvG7e5vID+LEIbc5JlOa6tRiJ/jhSuwR2/LXmtwjpE0nuyKmGNYpl3Hsk37Sg98z5ajpSyYasfzEcy27Yn01HTaxngAeF/EZ1a14MqqL7os6JLou15KjhGIlVkcwHo6A++xhdbFE4wwVympueJzlQEYPHRGsbCvtecClSKqgiqn9CiqEi8sa4WWfDdZIB7NacgbciUrD+T+wKpeJfMejZEZD5NT/0taUfGE1It1jcjE8PzKtTdV5MmmP27LMLxtbdU1zUyQDBdkm9EZI5pzRDRjKchjZ3/bTQB1eXaa326qgf3+ZwMJ1ablI6fmTDfQV1Ym0vthBA4FfE5OLzaCDxHODqTiGB+QgfnhbnGwmOsONTTBvkj0sT6KhBhonvUOcoMfEBElCkkbYGrrl5q4u3CJtLZvUBf6hmqXoxFHOHbOHG/SyEVhFb+Z1gtLB7W/vHy4fazKprJqrpxqzV+97QepsEwc1MoMZe7S8o45313J0gum0Zee2aHi0h3pOc4YfZ/11CzGg+uXyru/6kwivoYmS01ls/BGYRMCLXF4oXj8sUxnpIsqZi0G/IjONMpFXBsRr82W/8JNw1umlmP/p/lq3v0tQH3OvdL5Q/jsDzxEun3lQ8BIP9y7RKnGQ+J7WndZtscRVOsCB0sBs+N+/XzwHKm2P5d8hYzVb91Kwvded6T5VgcXm8pAXbBf2zn2fSassHnRKom0121Ds1asBtVc2maf92UY4G92NYqqo4+2o1lOP7cSMBTw3lL4LGomSaTZivOT2+yQIzs2acVtpx1wF49gRnvlVrZZz43Flt/7gQr1SqrzKRAAAAAAAAAAA=" alt="Foto de João Bosco">
 </section>
 
